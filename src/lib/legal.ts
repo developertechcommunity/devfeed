@@ -8,7 +8,7 @@ export const LEGAL = {
   // Üyelerin yazabileceği e-posta adresi
   contact: "",
   // Supabase projesini açarken seçilen sunucu bölgesi (Project Settings > General)
-  serverRegion: "",
+  serverRegion: "Frankfurt, Almanya",
   // Onay ve şifre kodlarını gönderen e-posta hizmetinin adı
   emailService: "",
   // Uygulamanın web sitesini barındıran hizmetin adı

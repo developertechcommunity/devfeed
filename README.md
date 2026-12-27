@@ -57,4 +57,4 @@ Expo SDK 58, React Native, TypeScript, NativeWind, TanStack Query ve Supabase ku
 
 ## Yayınlamadan önce
 
-`src/lib/legal.ts` dosyasının başındaki beş boşluk (iletişim adresi, sunucu bölgesi, e-posta hizmeti, barındırma hizmeti, yürürlük tarihi) dolana kadar kurallar ve gizlilik metni taslak olarak görünür.
+`src/lib/legal.ts` dosyasının başındaki dört boşluk (iletişim adresi, e-posta hizmeti, barındırma hizmeti, yürürlük tarihi) dolana kadar kurallar ve gizlilik metni taslak olarak görünür.
