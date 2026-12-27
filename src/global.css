@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* hitSlop tarayıcıda işlemiyor: küçük simgelerin dokunma alanını orada bu genişletiyor */
+.tap::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+}

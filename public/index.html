@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>%WEB_TITLE%</title>
+    <meta name="description" content="Developer Tech Community'nin blogu, akışı ve etkinlikleri" />
+    <!-- Blog herkese açık. Üyelere açık sayfaların aramada çıkmasını src/lib/web-page.ts engelliyor. -->
+    <!-- Bir bağlantı paylaşılınca görünen ad ve açıklama; her sayfada aynı. -->
+    <meta property="og:site_name" content="Developer Tech Community" />
+    <meta property="og:title" content="Developer Tech Community" />
+    <meta property="og:description" content="Topluluğun blogu, akışı ve etkinlikleri" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Telefonun ana ekranına eklenince uygulama gibi açılması için -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="DevFeed" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: #09090b;
+        color-scheme: dark;
+      }
+      body {
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+      /* Tasarım telefon genişliğine göre; bilgisayarda ortada bir sütun olarak durur */
+      #root {
+        display: flex;
+        height: 100%;
+        height: 100dvh;
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      /* iPhone, yazısı 16 pikselden küçük alana dokununca sayfayı büyütüyor */
+      @media (pointer: coarse) {
+        input,
+        textarea {
+          font-size: 16px !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>DevFeed'i kullanmak için tarayıcında JavaScript açık olmalı.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
