@@ -100,7 +100,7 @@ Bu bölümü yapmadan "Şifremi unuttum" üyelerde çalışmaz: Supabase'in haz�
 İkisi de uygulamada hazır, ama taslak. Kayıt ekranından, Hesap ayarları'ndan ve giriş sayfasıyla Profil'in en altından açılıyor.
 
 1. Uygulamada ikisini de oku. Metinler `src/lib/legal.ts` dosyasında, istediğin cümleyi değiştirebilirsin.
-2. Aynı dosyanın başındaki dört boşluğu tırnakların içine doldur: iletişim adresi, e-posta hizmeti, barındırma hizmeti, yürürlük tarihi. Sunucu bölgesinde Frankfurt yazıyor, projeni başka yerde açtıysan onu da değiştir. Hepsi dolunca sayfadaki taslak uyarısı kalkar. İşleten olarak Developer Tech Community yazıyor, topluluk adını `src/lib/community.ts` dosyasından değiştirebilirsin.
+2. Aynı dosyanın başındaki üç boşluğu tırnakların içine doldur: iletişim adresi, e-posta hizmeti, yürürlük tarihi. Sunucu bölgesinde Frankfurt, barındırma hizmetinde Netlify yazıyor, başkasını kullanıyorsan onları da değiştir. Hepsi dolunca sayfadaki taslak uyarısı kalkar. İşleten olarak Developer Tech Community yazıyor, topluluk adını `src/lib/community.ts` dosyasından değiştirebilirsin.
 3. Gizlilik metnini yayınlamadan önce kişisel veri konusunu bilen bir hukukçuya göster.
 
 ## 7. Web adresinde açma

@@ -12,7 +12,7 @@ export const LEGAL = {
   // Onay ve şifre kodlarını gönderen e-posta hizmetinin adı
   emailService: "",
   // Uygulamanın web sitesini barındıran hizmetin adı
-  webHost: "",
+  webHost: "Netlify",
   // Metinlerin yürürlük tarihi, örneğin "15 Ocak 2027"
   effectiveDate: "",
 };
